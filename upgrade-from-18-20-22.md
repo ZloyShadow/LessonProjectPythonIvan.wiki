@@ -10,3 +10,16 @@ after rebooting (reboot)
  
 and get a new version
 ![Screenshot_8](https://github.com/ZloyShadow/LessonProjectPythonIvan/assets/97873874/40cf2f91-2116-4bb1-b85c-d2bdbe03c042)
+
+before the next update, I received a notification
+
+please install all avialible updates for your reliases before upgrading
+
+fixed it by clearing the cache and updating all packages again
+
+clearing cache command 1.apt clean 2.apt autoclean
+
+Then there were also problems in third-party repositories and had to manually prescribe them
+
+![Screenshot_11](https://github.com/ZloyShadow/LessonProjectPythonIvan/assets/97873874/64bdbcb7-1ed7-4eb4-ad93-33b9a811f265)
+and then everything updated
